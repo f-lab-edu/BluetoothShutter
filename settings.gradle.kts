@@ -36,4 +36,9 @@ include(":domain:usecase")
 
 include(":data:local")
 include(":data:repository")
+
+include(":feature:device-list")
+include(":feature:connection")
+include(":feature:camera-remote")
+include(":feature:splash")
 include(":data:network")
