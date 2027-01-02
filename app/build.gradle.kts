@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.btshutter.hilt)
 }
 
 android {
@@ -37,7 +38,15 @@ android {
 }
 
 dependencies {
+    implementation(project(":core:bluetooth"))
     implementation(project(":core:designsystem"))
+    implementation(project(":data:local"))
+    implementation(project(":data:network"))
+    implementation(project(":data:repository"))
+    implementation(project(":feature:camera-remote"))
+    implementation(project(":feature:connection"))
+    implementation(project(":feature:device-list"))
+    implementation(project(":feature:splash"))
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
@@ -47,6 +56,7 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.navigation.compose)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
