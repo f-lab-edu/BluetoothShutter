@@ -35,4 +35,5 @@ include(":domain:repository")
 include(":domain:usecase")
 
 include(":data:local")
+include(":data:repository")
 include(":data:network")
