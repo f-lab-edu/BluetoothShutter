@@ -25,3 +25,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "BTShutter"
 include(":app")
+
+include(":core:common")
+include(":core:bluetooth")
+include(":core:designsystem")
