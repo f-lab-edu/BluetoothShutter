@@ -29,3 +29,7 @@ include(":app")
 include(":core:common")
 include(":core:bluetooth")
 include(":core:designsystem")
+
+include(":domain:model")
+include(":domain:repository")
+include(":domain:usecase")
