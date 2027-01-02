@@ -1,5 +1,5 @@
 plugins {
-    kotlin-dsl
+    `kotlin-dsl`
 }
 
 group = "com.apbley.btshutter.buildlogic"
@@ -36,6 +36,10 @@ gradlePlugin {
         register("androidRoom") {
             id = libs.plugins.btshutter.android.room.get().pluginId
             implementationClass = "com.apbley.btshutter.buildlogic.AndroidRoomConventionPlugin"
+        }
+        register("androidFeature") {
+            id = libs.plugins.btshutter.android.feature.get().pluginId
+            implementationClass = "com.apbley.btshutter.buildlogic.AndroidFeatureConventionPlugin"
         }
     }
 }
